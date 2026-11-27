@@ -102,6 +102,17 @@ the aligned face, the reconstruction and the result side by side.
 | <kbd>Ctrl</kbd>+<kbd>S</kbd> | save the result |
 | <kbd>Esc</kbd> | quit |
 
+## Inoculant
+
+**Inoculant: poison / cure...** in the side panel (when [Inoculant](https://github.com/CursedPrograms/Inoculant) is installed):
+
+- **Save with poison:** saved pictures get an almost invisible cloak on the faces, against face swaps and face
+  recognition. Inoculant's report (how far the face moved from you) shows in the status line.
+- **Cure poison when I open a photo:** photos you open are checked for a cloak and washed with Inoculant's
+  purifiers first.
+- Strength, steps, texture, colour, robustness and the cure's JPEG quality, blur and shrink are sliders.
+- The settings are shared by every Changeling.
+
 ## Licenses
 
 The code here is MIT-derived (e4e, rosinality/stylegan2-pytorch). The pretrained StyleGAN2 FFHQ
